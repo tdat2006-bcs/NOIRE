@@ -1,0 +1,394 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="NOIRÉ - A premium coffee experience. Discover exceptional coffee and timeless elegance.">
+
+    <title>NOIRÉ | Premium Coffee Experience</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Main JavaScript -->
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="nav__logo">
+                NOIRÉ<span>.</span>
+            </a>
+
+            <ul class="nav__list" id="navList">
+
+                <li>
+                    <a href="index.html" class="nav__link active">Home</a>
+                </li>
+
+                <li>
+                    <a href="about.html" class="nav__link">About</a>
+                </li>
+
+                <li>
+                    <a href="menu.html" class="nav__link">Menu</a>
+                </li>
+
+                <li>
+                    <a href="gallery.html" class="nav__link">Gallery</a>
+                </li>
+
+                <li>
+                    <a href="contact.html" class="nav__link">Contact</a>
+                </li>
+
+            </ul>
+
+            <a href="contact.html" class="nav__button">
+                Book a Table
+            </a>
+
+            <button
+                class="menu__toggle"
+                id="navToggle"
+                type="button"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="navList"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero" id="home">
+
+            <div class="hero__overlay"></div>
+
+            <div class="hero__content">
+
+                <p class="hero__subtitle">
+                    WELCOME TO NOIRÉ COFFEE HOUSE
+                </p>
+
+                <h1 class="hero__title">
+                    Experience the
+                    <br>
+                    Art of <span>Coffee.</span>
+                </h1>
+
+                <p class="hero__description">
+                    Discover a world where exceptional coffee,
+                    timeless elegance, and unforgettable moments
+                    come together.
+                </p>
+
+                <div class="hero__actions">
+
+                    <a href="menu.html" class="hero__button">
+                        Explore Our Menu
+                    </a>
+
+                    <a href="about.html" class="hero__link">
+                        Discover More
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero__bottom">
+
+                <span class="hero__line"></span>
+
+                <p>SCROLL TO DISCOVER</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FEATURED MENU ================= -->
+
+        <section class="featured-menu" id="menu">
+
+            <div class="menu__header">
+
+                <p class="menu__subtitle">
+                    OUR SELECTION
+                </p>
+
+                <h2 class="menu__title">
+                    Featured <span>Menu</span>
+                </h2>
+
+                <p class="menu__description">
+                    Carefully crafted coffee for extraordinary moments.
+                </p>
+
+            </div>
+
+
+            <div class="menu__list">
+
+                <!-- PRODUCT 1 -->
+
+                <article class="menu__card">
+
+                    <div class="menu__image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600"
+                            alt="Classic Espresso"
+                            loading="lazy"
+                        >
+
+                        <span class="menu__tag">
+                            BEST SELLER
+                        </span>
+
+                    </div>
+
+                    <div class="menu__info">
+
+                        <h3>Classic Espresso</h3>
+
+                        <p>
+                            Rich aroma, bold flavor, and a perfect finish.
+                        </p>
+
+                        <span class="menu__price">
+                            45.000đ
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 2 -->
+
+                <article class="menu__card">
+
+                    <div class="menu__image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=600"
+                            alt="Classic Cappuccino"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+                    <div class="menu__info">
+
+                        <h3>Classic Cappuccino</h3>
+
+                        <p>
+                            Smooth espresso blended with silky milk foam.
+                        </p>
+
+                        <span class="menu__price">
+                            55.000đ
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 3 -->
+
+                <article class="menu__card">
+
+                    <div class="menu__image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600"
+                            alt="Iced Latte"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+                    <div class="menu__info">
+
+                        <h3>Iced Latte</h3>
+
+                        <p>
+                            Refreshing espresso with chilled creamy milk.
+                        </p>
+
+                        <span class="menu__price">
+                            60.000đ
+                        </span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="menu__footer">
+
+                <a href="menu.html" class="menu__button">
+                    View Full Menu
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT PREVIEW ================= -->
+
+        <section class="about-preview" id="about">
+
+            <div class="about__image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=900"
+                    alt="NOIRÉ Coffee Interior"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="about__content">
+
+                <p class="about__subtitle">
+                    OUR STORY
+                </p>
+
+                <h2 class="about__title">
+                    More Than Just
+                    <span>Coffee.</span>
+                </h2>
+
+                <p class="about__description">
+                    At NOIRÉ, we believe coffee is more than a drink.
+                    It is an experience, a moment of calm, and a
+                    celebration of craftsmanship.
+                </p>
+
+                <a href="about.html" class="about__button">
+                    Discover Our Story
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= RESERVATION ================= -->
+
+        <section class="reservation" id="reservation">
+
+            <div class="reservation__content">
+
+                <p class="reservation__subtitle">
+                    YOUR MOMENT, YOUR SPACE
+                </p>
+
+                <h2 class="reservation__title">
+                    Make Every Moment
+                    <span>Special.</span>
+                </h2>
+
+                <p class="reservation__description">
+                    Join us for exceptional coffee and unforgettable moments.
+                </p>
+
+                <a href="contact.html" class="reservation__button">
+                    Reserve Your Table
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FOOTER ================= -->
+
+        <footer class="footer" id="contact">
+
+            <div class="footer__content">
+
+                <div class="footer__brand">
+
+                    <a href="index.html" class="footer__logo">
+                        NOIRÉ<span>.</span>
+                    </a>
+
+                    <p>
+                        A refined coffee experience.
+                        Crafted with passion.
+                    </p>
+
+                </div>
+
+
+                <div class="footer__links">
+
+                    <h3>Explore</h3>
+
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="menu.html">Menu</a>
+                    <a href="gallery.html">Gallery</a>
+
+                </div>
+
+
+                <div class="footer__links">
+
+                    <h3>Contact</h3>
+
+                    <p>Monday - Sunday</p>
+                    <p>08:00 AM - 10:00 PM</p>
+                    <a href="contact.html">Get In Touch</a>
+
+                </div>
+
+            </div>
+
+            <div class="footer__bottom">
+
+                <p>
+                    © 2026 NOIRÉ Coffee House. All Rights Reserved.
+                </p>
+
+            </div>
+
+        </footer>
+
+    </main>
+
+</body>
+</html>
