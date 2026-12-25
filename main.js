@@ -425,3 +425,20 @@ document.addEventListener("DOMContentLoaded", () => {
   console.log("NOIRÉ website initialized successfully.");
 
 });
+document.addEventListener("DOMContentLoaded", () => {
+    const authNav = document.getElementById("authNav");
+
+    if (!authNav || typeof getCurrentUser !== "function") return;
+
+    const user = getCurrentUser();
+
+    if (user) {
+        authNav.innerHTML = `
+            <span>Welcome, ${user.name}</span>
+            <a href="${user.role === "admin" ? "admin.html" : "user.html"}">
+                MY ACCOUNT
+            </a>
+            <button onclick="logout()">LOGOUT</button>
+        `;
+    }
+});
