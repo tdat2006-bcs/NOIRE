@@ -1,0 +1,455 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="NOIRÉ - A premium coffee experience. Discover exceptional coffee and timeless elegance.">
+
+    <title>NOIRÉ | Premium Coffee Experience</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS: GIỮ NGUYÊN ĐƯỜNG DẪN -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="auth.css">
+
+    <style>
+        /* MOBILE MENU FIX */
+        .menu__grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 24px;
+        }
+
+        .menu__card {
+            min-width: 0;
+            overflow: hidden;
+        }
+
+        .menu__image {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            overflow: hidden;
+        }
+
+        .menu__image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .menu__info {
+            padding: 18px;
+        }
+
+        .menu__info h3 {
+            margin-bottom: 10px;
+        }
+
+        .menu__info p {
+            line-height: 1.6;
+            margin-bottom: 18px;
+        }
+
+        .menu__purchase {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: nowrap;
+        }
+
+        .menu__price {
+            margin: 0 !important;
+            white-space: nowrap;
+        }
+
+        .menu__buy-btn {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px 18px;
+            background: #c69a65;
+            color: #171310;
+            border: 1px solid #c69a65;
+            border-radius: 4px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 700;
+            white-space: nowrap;
+            transition: .3s;
+            flex-shrink: 0;
+        }
+
+        .menu__buy-btn:hover {
+            background: transparent;
+            color: #c69a65;
+        }
+
+        @media (max-width: 768px) {
+            .menu__grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 14px;
+            }
+
+            .menu__info {
+                padding: 12px;
+            }
+
+            .menu__info h3 {
+                font-size: 19px;
+            }
+
+            .menu__info p {
+                font-size: 13px;
+                margin-bottom: 14px;
+            }
+
+            .menu__price {
+                font-size: 14px;
+            }
+
+            .menu__buy-btn {
+                padding: 9px 12px;
+                font-size: 12px;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .menu__grid {
+                grid-template-columns: 1fr;
+            }
+
+            .menu__image {
+                aspect-ratio: 16 / 9;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="index.html" class="nav__logo">
+                NOIRÉ<span>.</span>
+            </a>
+
+            <button class="menu__toggle" id="navToggle"
+                aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <ul class="nav__list" id="navList">
+                <li><a href="index.html" class="nav__link">Home</a></li>
+                <li><a href="about.html" class="nav__link">About</a></li>
+                <li><a href="menu.html" class="nav__link">Menu</a></li>
+                <li><a href="gallery.html" class="nav__link">Gallery</a></li>
+                <li><a href="contact.html" class="nav__link">Contact</a></li>
+            </ul>
+
+            <!-- AUTHENTICATION -->
+            <div class="auth-buttons" id="authButtons">
+                <a href="login.html"
+                    class="auth-button auth-button--login">
+                    Login
+                </a>
+
+                <a href="register.html"
+                    class="auth-button auth-button--register">
+                    Register
+                </a>
+            </div>
+
+            <!-- USER MENU -->
+            <div class="auth-user" id="userMenu" style="display:none;">
+                <span id="userName">User</span>
+                <button id="logoutBtn" type="button">
+                    Logout
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero__content">
+
+                <span class="hero__subtitle">
+                    WELCOME TO NOIRÉ
+                </span>
+
+                <h1>
+                    A Perfect Cup.<br>
+                    A Timeless Moment.
+                </h1>
+
+                <p>
+                    Experience the art of exceptional coffee
+                    in a space designed for elegance and comfort.
+                </p>
+
+                <div class="hero__buttons">
+                    <a href="menu.html" class="btn btn--primary">
+                        Explore Menu
+                    </a>
+
+                    <a href="about.html" class="btn btn--outline">
+                        Our Story
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURED MENU -->
+        <section class="menu section" id="featured-menu">
+
+            <div class="section__header">
+                <span class="section__subtitle">
+                    OUR SELECTION
+                </span>
+
+                <h2 class="section__title">
+                    Featured Menu
+                </h2>
+
+                <p>
+                    Discover our carefully crafted signature coffee.
+                </p>
+            </div>
+
+
+            <div class="menu__grid">
+
+                <!-- PRODUCT 1 -->
+                <article class="menu__card">
+
+                    <div class="menu__image">
+                        <img
+                            src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&w=800&q=85"
+                            alt="Classic Espresso"
+                            loading="lazy">
+                    </div>
+
+                    <div class="menu__info">
+
+                        <h3>Classic Espresso</h3>
+
+                        <p>
+                            Rich espresso with a deep and
+                            unforgettable aroma.
+                        </p>
+
+                        <div class="menu__purchase">
+
+                            <span class="menu__price">
+                                45.000đ
+                            </span>
+
+                            <a href="menu.html"
+                                class="menu__buy-btn">
+                                Mua
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 2 -->
+                <article class="menu__card">
+
+                    <div class="menu__image">
+                        <img
+                            src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=800&q=85"
+                            alt="Classic Cappuccino"
+                            loading="lazy">
+                    </div>
+
+                    <div class="menu__info">
+
+                        <h3>Classic Cappuccino</h3>
+
+                        <p>
+                            Smooth espresso blended with
+                            silky milk foam.
+                        </p>
+
+                        <div class="menu__purchase">
+
+                            <span class="menu__price">
+                                55.000đ
+                            </span>
+
+                            <a href="menu.html"
+                                class="menu__buy-btn">
+                                Mua
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 3 -->
+                <article class="menu__card">
+
+                    <div class="menu__image">
+                        <img
+                            src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=85"
+                            alt="Iced Latte"
+                            loading="lazy">
+                    </div>
+
+                    <div class="menu__info">
+
+                        <h3>Iced Latte</h3>
+
+                        <p>
+                            Refreshing espresso with
+                            chilled creamy milk.
+                        </p>
+
+                        <div class="menu__purchase">
+
+                            <span class="menu__price">
+                                60.000đ
+                            </span>
+
+                            <a href="menu.html"
+                                class="menu__buy-btn">
+                                Mua
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="menu__footer">
+                <a href="menu.html" class="btn btn--primary">
+                    View Full Menu
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT PREVIEW -->
+        <section class="about section" id="about">
+
+            <div class="about__content">
+
+                <span class="section__subtitle">
+                    OUR STORY
+                </span>
+
+                <h2 class="section__title">
+                    More Than Just Coffee
+                </h2>
+
+                <p>
+                    At NOIRÉ, every cup tells a story.
+                    We believe great coffee is an experience
+                    worth slowing down for.
+                </p>
+
+                <a href="about.html" class="btn btn--primary">
+                    Discover Our Story
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESERVATION -->
+        <section class="reservation section">
+
+            <div class="section__header">
+
+                <span class="section__subtitle">
+                    VISIT NOIRÉ
+                </span>
+
+                <h2 class="section__title">
+                    Your Moment Starts Here
+                </h2>
+
+                <p>
+                    Come and enjoy a beautiful coffee experience
+                    with us.
+                </p>
+
+                <a href="contact.html" class="btn btn--primary">
+                    Contact Us
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer__content">
+
+            <a href="index.html" class="nav__logo">
+                NOIRÉ<span>.</span>
+            </a>
+
+            <p>
+                A premium coffee experience.
+            </p>
+
+            <div class="footer__links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="menu.html">Menu</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <p class="footer__copyright">
+                © 2026 NOIRÉ Coffee. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT: GIỮ NGUYÊN ĐƯỜNG DẪN -->
+    <script src="db.js" defer></script>
+    <script src="auth.js" defer></script>
+    <script src="main.js" defer></script>
+
+</body>
+</html>

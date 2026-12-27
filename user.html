@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account | NOIRÉ</title><link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="auth.css">
+
+<script src="database.js" defer></script>
+<script src="auth.js" defer></script>
+
+</head><body><main class="dashboard">
+
+    <header class="dashboard-header">
+
+        <div>
+            <h1 class="dashboard-title">MY NOIRÉ</h1>
+            <p>Welcome, <span data-user-name>Customer</span></p>
+        </div>
+
+        <button class="dashboard-button" data-logout>
+            LOG OUT
+        </button>
+
+    </header>
+
+    <section class="dashboard-card">
+        <h2>My Account</h2>
+        <p>Welcome to your personal NOIRÉ account.</p>
+        <p>Account type: Customer</p>
+    </section>
+
+    <section class="dashboard-card">
+        <h2>Account Information</h2>
+        <p>Name: <span data-user-name></span></p>
+    </section>
+
+    <a href="index.html" class="auth-back">
+        ← Back to Website
+    </a>
+
+</main>
+
+</body>
+</html>

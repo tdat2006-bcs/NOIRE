@@ -1,0 +1,261 @@
+
+/* ========================================
+   NOIRÉ AUTHENTICATION
+   Login & Register - Responsive Design
+======================================== */
+
+/* RESET RIÊNG */
+.auth-page,
+.auth-page * {
+    box-sizing: border-box;
+}
+
+.auth-page {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 30px 16px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        radial-gradient(
+            circle at top,
+            #3b291e 0%,
+            #211913 45%,
+            #12100e 100%
+        );
+
+    color: #f5eee5;
+    font-family: Arial, sans-serif;
+}
+
+/* CONTAINER */
+.auth-container {
+    width: 100%;
+    max-width: 440px;
+
+    padding: 42px 36px;
+
+    background: rgba(35, 27, 21, 0.96);
+
+    border: 1px solid rgba(190, 145, 100, 0.25);
+    border-radius: 18px;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.5),
+        0 0 30px rgba(180, 120, 70, 0.06);
+
+    text-align: center;
+}
+
+/* BRAND */
+.auth-container .brand {
+    display: inline-block;
+    margin-bottom: 28px;
+
+    color: #c9a477;
+    text-decoration: none;
+
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: bold;
+    letter-spacing: 7px;
+}
+
+/* HEADING */
+.auth-container h1 {
+    margin: 0 0 10px;
+
+    color: #f5eee5;
+
+    font-family: Georgia, serif;
+    font-size: 29px;
+    font-weight: normal;
+}
+
+/* DESCRIPTION */
+.auth-container > p {
+    margin: 0 0 30px;
+
+    color: #aa9b8d;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* FORM */
+.auth-container form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+/* LABEL */
+.auth-container label {
+    margin-bottom: 9px;
+
+    color: #d6b58e;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* INPUT */
+.auth-container input {
+    width: 100%;
+    height: 48px;
+
+    margin-bottom: 20px;
+    padding: 0 15px;
+
+    background: #171310;
+    color: #f5eee5;
+
+    border: 1px solid #49382c;
+    border-radius: 7px;
+
+    outline: none;
+    font-size: 14px;
+
+    transition: 0.25s;
+}
+
+.auth-container input::placeholder {
+    color: #786b60;
+}
+
+.auth-container input:focus {
+    border-color: #c9a477;
+    box-shadow: 0 0 0 3px rgba(201, 164, 119, 0.12);
+}
+
+/* MESSAGE */
+.auth-container .message {
+    min-height: 18px;
+    margin: 0 0 15px;
+
+    color: #ff7777;
+    font-size: 13px;
+    text-align: center;
+}
+
+.auth-container .message.success {
+    color: #83d6a0;
+}
+
+/* BUTTON */
+.auth-container button {
+    width: 100%;
+    min-height: 50px;
+
+    margin-top: 5px;
+
+    background: linear-gradient(
+        135deg,
+        #c9a477,
+        #a77a4d
+    );
+
+    color: #171310;
+
+    border: none;
+    border-radius: 7px;
+
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-container button:hover {
+    background: #e0bd91;
+    transform: translateY(-2px);
+}
+
+.auth-container button:active {
+    transform: scale(0.98);
+}
+
+/* FOOTER */
+.auth-container .auth-footer {
+    margin-top: 26px;
+
+    color: #aa9b8d;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.auth-container .auth-footer a {
+    margin-left: 5px;
+
+    color: #d4ad7d;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.auth-container .auth-footer a:hover {
+    color: #f0d0a6;
+    text-decoration: underline;
+}
+
+/* BACK HOME */
+.auth-container .back-home {
+    display: inline-block;
+    margin-top: 25px;
+
+    color: #958476;
+    font-size: 13px;
+    text-decoration: none;
+
+    transition: 0.25s;
+}
+
+.auth-container .back-home:hover {
+    color: #d4ad7d;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+    .auth-page {
+        padding: 20px 14px;
+        align-items: center;
+    }
+
+    .auth-container {
+        padding: 32px 22px;
+        border-radius: 14px;
+    }
+
+    .auth-container .brand {
+        font-size: 30px;
+        margin-bottom: 23px;
+    }
+
+    .auth-container h1 {
+        font-size: 25px;
+    }
+
+    .auth-container input {
+        height: 46px;
+        font-size: 14px;
+    }
+
+    .auth-container button {
+        min-height: 48px;
+    }
+}
+
+/* SMALL SCREEN */
+@media (max-width: 350px) {
+    .auth-container {
+        padding: 28px 17px;
+    }
+
+    .auth-container .auth-footer {
+        font-size: 12px;
+    }
+}
